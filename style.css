@@ -1,0 +1,311 @@
+nav {
+    background-color: #333;
+    padding: 10px 0;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: right;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li {
+    margin: 0 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    padding: 8px 12px;
+}
+
+nav li a:hover {
+    background-color: #555;
+    border-radius: 5px;
+}
+/* Team n */
+#ME{
+   justify-items: left;
+   float: none;
+   height: 300px;
+   width: 300px;
+   border-radius: 20px;
+}
+
+.Team{
+    background-image:url(image/background\ img\ for\ TEAM.png);
+    background-repeat: no-repeat;
+}
+
+.container{
+    display: flex;
+}
+
+.abdul{
+    
+    width: 520px;
+    height: 295px;
+    padding: 10px;
+
+    border: 2px solid black;  
+    border-radius: 10px; 
+}
+
+.abdulpara{
+    font-size: medium;
+    font-family: 'Times New Roman', Times, serif ;
+
+}
+#Danzel{
+    justify-items: left;
+    float: none;
+    height: 300px;
+    width: 300px;
+    border-radius: 20px;
+}
+
+.danzel{
+    width: 400px;
+    height: 150px;
+    padding: 10px;
+
+    border: 2px solid black;  
+    border-radius: 10px; 
+}
+
+.danzelpara{
+    font-size: medium;
+    font-family: 'Times New Roman', Times, serif ;
+}
+
+#Iqbal{
+    justify-items: left;
+    float: none;
+    height: 300px;
+    width: 300px;
+    border-radius: 20px;
+}
+
+.Iqbal{
+    width: 400px;
+    height: 200px;
+    padding: 10px;
+
+    border: 2px solid black;  
+    border-radius: 10px; 
+}
+
+.Iqbalpara{
+    font-size: medium;
+    font-family: 'Times New Roman', Times, serif ;
+}
+
+/* Home */
+.home{
+    background-image: url(image/background\ for\ home.png);
+    background-size: cover; 
+    background-position: center;
+    background-repeat: no-repeat; 
+    background-attachment: fixed;
+    display: flex;
+    flex-direction: column;
+}
+.cancertopic{
+    display: flex;
+}
+.cancer{
+    width: 300px;
+    height: 300px;
+    justify-items: left;
+    margin-left: 190px;
+    margin-top: 10px;  
+}
+
+.first{
+    font-size: medium;
+    font-family: 'Times New Roman', Times, serif ;
+}
+
+.mianthing{
+    font-size: 17px;
+    font-family: 'Times New Roman', Times, serif;
+    
+}
+
+.hero {
+    text-align: center;
+    padding: 60px;
+    background: #27ae60;
+    color: white;
+}
+
+.info-section {
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+    border: 2px solid #000000;
+}
+
+.box {
+    width: 45%;
+    background: transparent;
+    padding: 20px;
+    font-size: larger;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+
+.articles {
+    padding: 20px;
+}
+
+.card {
+    background: white;
+    margin: 10px 0;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.videos {
+    text-align: center;
+    padding: 20px;
+}
+
+.videos a {
+    display: block;
+    margin: 10px;
+    color: blue;
+}
+
+footer {
+    text-align: center;
+    background: #2c3e50;
+    color: white;
+    padding: 10px;
+}
+
+/* resarch */
+
+
+.resarchs{
+    background-image: url(image/background\ for\ resarch.jpeg);
+    background-size: cover; 
+    background-position: center;
+    background-repeat: no-repeat; 
+    background-attachment: fixed;
+
+}
+
+.articles {
+    padding: 30px;
+}
+
+.card {
+    background: white;
+    margin: 20px 0;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.articles-hero {
+    height: 60vh;
+    background: url("https://images.unsplash.com/photo-1526256262350-7da7584cf5eb") no-repeat center/cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: black;
+    text-align: center;
+    padding: 20px;
+}
+
+.resources {
+    padding: 30px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.snippet {
+    font-style: italic;
+    color: gray;
+    margin-bottom: 10px;
+}
+
+.card h2 {
+    margin-bottom: 10px;
+}
+
+.card h3 {
+    margin-top: 15px;
+}
+
+.card ul {
+    margin-left: 20px;
+}
+
+/* treatments */
+
+/* TABLE SECTION */
+.table-section {
+    padding: 30px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+table, th, td {
+    border: 1px solid #ccc;
+}
+
+th {
+    background: #2c3e50;
+    color: white;
+    padding: 10px;
+}
+
+td {
+    padding: 10px;
+    text-align: center;
+}
+
+
+.gallery {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 30px;
+    flex-wrap: wrap;
+}
+
+.gallery .card {
+    width: 250px;
+    text-align: center;
+}
+
+.gallery img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.gallery a {
+    display: inline-block;
+    margin-top: 10px;
+    text-decoration: none;
+    color: #27ae60;
+}
